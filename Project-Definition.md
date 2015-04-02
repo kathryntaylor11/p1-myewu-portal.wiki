@@ -27,5 +27,4 @@ EWU student who wants to access class and degree options and teacher info. Alumn
 3. option: also have a list of coming up due dates for the next seven days on a sidebar
 
 ### How is this user experience improved?
-
 able to access these things quickly and from the portal, consolidates three websites into one so you don't need to log in 3 times to check things. it's all there and streamlines the experience. 
