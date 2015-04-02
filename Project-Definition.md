@@ -1,13 +1,9 @@
 ## Objectives
-
 1. Links to Canvas/Eaglenet at all, link to homepage (Infographic that can be clicked on (see 1))
-
 2. list of your teachers/their contact info for that quarter
-
 3. class search / degree audit
 
 ## User
-
 EWU student who wants to access class and degree options and teacher info. Alumni who want to catch up with the school news or donate. Faculty who want to plan classes or manage classes.
 
 ## User Flow
