@@ -11,8 +11,8 @@ EWU student who wants to access class and degree options and teacher info. Alumn
 ### Pay Tuition
 1. on myewu, click on "pay bills" 
 2. see balance
-3. enter card info
-4. option to save for later
+3. enter card info / have a button you can click if you've already saved a card to the account
+4. option to save for later (if imputting new card info)
 5. bill is paid
 
 ### Register for Classes
